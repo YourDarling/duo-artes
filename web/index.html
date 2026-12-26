@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#812c22">
+  <meta name="description" content="Две школы меча. Иллюстрированный трактат о немецком и итальянском фехтовании, наставления мастеров и испытание ученика.">
+  <link rel="icon" href="seal.svg" type="image/svg+xml">
+  <title>Две школы меча</title>
+  <style>
+    body{margin:0;background:#f6ecd4;color:#261e17}
+    main{position:absolute;inset:12px;display:grid;place-content:center;text-align:center;border:4px double #261e17;font:20px Georgia,serif}
+    h1{font-weight:normal;font-size:clamp(28px,6vw,48px);margin:18px 0}
+    p{color:#812c22;margin:0;font-style:italic}
+  </style>
+</head>
+<body>
+  <main><img src="seal.svg" width="70" height="70" style="margin:auto" alt=""><h1>Две школы меча</h1><p id="status">Открываем трактат…</p><noscript>Для чтения включите JavaScript.</noscript></main>
+  <script>
+    window.addEventListener('flutter-first-frame',()=>document.querySelector('main')?.remove());
+    setTimeout(()=>{const s=document.querySelector('#status');if(s)s.innerText='Если загрузка затянулась, обновите страницу.'},30000);
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+name: duo_artes
+version: 1.4.0+5
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - fonts/OFL.txt
+    - assets/0.png
+    - assets/1.png
+    - assets/2.png
+    - assets/ideas.png
+    - assets/print0.png
+    - assets/print1.png
+    - assets/print2.png
+    - assets/print3.png
+    - assets/print4.png
+    - assets/print5.png
+    - assets/print6.png
+    - assets/print7.png
+    - assets/print8.png
+    - assets/print9.png
+    - assets/print10.png
+    - assets/print11.png
+    - assets/print12.png
+    - assets/print13.png
+    - assets/print14.png
+    - assets/print15.png
+    - assets/print16.png
+    - assets/print17.png
+    - assets/print18.png
+
+
+
+
+
+  fonts:
+    - family: Lora
+      fonts:
+        - asset: fonts/Lora.ttf
+        - asset: fonts/Lora-Italic.ttf
+          style: italic
+
+
