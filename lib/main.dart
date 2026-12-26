@@ -66,10 +66,12 @@ class _Book extends State<Book> with Reader, Library {
                 child: Icon(Icons.diamond_outlined, size: 16, color: red))
         ]
       ]);
-  Widget art(int i) => ColorFiltered(
-      colorFilter: const ColorFilter.mode(paper, BlendMode.multiply),
-      child: Image.asset('assets/$i.png',
-          excludeFromSemantics: true, fit: BoxFit.contain));
+  Widget art(int i) => AspectRatio(
+      aspectRatio: 1.5,
+      child: ColorFiltered(
+          colorFilter: const ColorFilter.mode(paper, BlendMode.multiply),
+          child: Image.asset('assets/$i.png',
+              excludeFromSemantics: true, fit: BoxFit.contain)));
   Widget btn(String name, VoidCallback f, [bool fill = false]) => Padding(
       padding: const EdgeInsets.symmetric(vertical: 5),
       child: Material(
@@ -307,4 +309,3 @@ class _Book extends State<Book> with Reader, Library {
                             ])))))));
   }
 }
-
